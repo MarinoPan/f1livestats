@@ -10,6 +10,8 @@ const LogoTeam: React.FC<{ TeamName: string }> = ({ TeamName }) => {
         Ferrari: "/logo-team/ferrari.svg",
         "Haas F1 Team": "/logo-team/haas.svg",
         Mercedes: "/logo-team/mercedes.svg",
+        Audi: "/logo-team/audi.svg",
+        Cadillac: "/logo-team/cadillac.svg",
     };
 
     return logo[TeamName] ? (
